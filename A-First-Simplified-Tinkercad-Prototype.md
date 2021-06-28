@@ -7,7 +7,7 @@ The NPN transistor that is used in the circuit above (the component inscribed wi
 
 The following video demonstrates the working principle of the prototype. Note that the first double vibration that can be observed at the beginning of the video signals that we may now adjust the potentiometer such that we can use the chosen value as a reference value to which all further measurements will be compared. After a five seconds time frame in which we could determine our reference value, there is again a double vibration signaling the end of the initialization/calibration phase. After that, we may change the potentiometer measurements as we wish. Once in a second, the microcontroller measures its state. If the measurement exceeds the initially set reference value, the vibration motor is triggered until a next measurement falls back below the reference value. The code for this prototype can be found <a href="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Arduino%20Code/tinkercadPrototype/tinkercadPrototype.ino">here</a>&nbsp;(.ino file).
 
-[![DemoVideo](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/TinkercadPrototypDemo.mp4)](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/TinkercadPrototypDemo.mp4 "Tinkercad Demonstration Video")
+[![DemoVideo](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/TinkercadPrototypDemo.mp4)](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/TinkercadPrototypDemo.mp4 "Tinkercad Demonstration Video")
 
 
 Overview:
