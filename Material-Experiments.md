@@ -1,3 +1,17 @@
 Important to test the materials before using them. I made the experience that conductive yarns might differ significantly in their resistance and stability. I documented some of my experiments and conclusions below:
 
 <h5>Yarn/Thread Testing</h5><p>For that purpose, I tested several conductive yarns/threads on their resistance. This test should support my decision on which yarn/thread will work best for my crochet stretch sensor.</p><p>In total, there were seven different yarns/threads. To get approximately equal testing conditions, I cut all of them with the same length. I then connected them to a multimeter and compared the resulting resistance values.</p><p>The following image visualizes the results (I am sorry for the bad image quality).</p><p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/YarnEvaluation.png" alt="Testing for which of the yarns I could measure resistance." width="800" height="575" class="img-responsive atto_image_button_middle"><br></p><p>As depicted above, for three of the yarns/threads, I could not measure any resistance at all. Thus, they won't be suitable for my sensor as I do not have any guarantee that they work there. In addition to that, I observed that the metal soft yarn teared up easily which disqualifies it for crocheting as well.</p><p>All other four yarns (lower row) seem to be test-worthy for the incorporation into the stretch sensor.</p><p>Equipped with those four different yarns and some further crocheting material (depicted below), I start with the construction of the sensor.</p><h5>Stretch Sensor Materials</h5><p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/stretchSensorMaterials.png" alt="Materials to use/test for the stretch sensor." width="500" height="375" class="img-responsive atto_image_button_middle"><br></p><p>In the image above, the leftmost yarns/threads are all conductive. In the second column, there are two different elastic yarns. The wool and the crochet hook on the right side build the starting position of the construction. With the multimeter, we will test later on the effect of stretching on our finished sensor(s).</p>
+
+
+Overview:
+
+1. [Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
+2. [Concept](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Concept)
+3. [List of Materials](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/List-of-Materials)
+4. [Material Experiments](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Material-Experiments)
+5. [A First Simple Tinkercad Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/A-First-Simplified-Tinkercad-Prototype)
+6. [Crocheting the Stretch Sensor](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Crocheting-the-Stretch-Sensor)
+7. [Building and Testing a Simple Physical Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Building-and-Testing-a-Simple-Physical-Prototype)
+8. [Constructing the Vibe Module](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Constructing-the-Vibe-Module)
+9. [Putting It All Together: Construction of the Interactive Sleeve](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Putting-It-All-Together:-Construction-of-the-Interactive-Sleeve)
+10. [Lessons Learned](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Lessons-Learned)
