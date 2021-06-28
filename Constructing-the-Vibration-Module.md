@@ -2,8 +2,9 @@ The construction of the vibe module is fully inspired by the corresponding [Koba
 
 First, cut a small piece of plastic in an oval form large enough to add the vibe module and two snaps on it. This will be the module's solid base. Next, glue the vibe motor at the center of the oval and cut two holes for the snaps on the left and the right side. The snaps help you to easily attach and detach the vibe module. As the conductive ends of the vibe module (which we need to connect the motor to the rest of the circuit) are really short, knot some conductive thread around both ends. This gives us a much easier and larger point of connection to the vibe module. The result may look as depicted in the image on the bottom left. Finally, to hide and solidify the technical components and the copper knots, add some insulating Sugru around them and let them dry. This results in a hard and robust encapsulation hiding its technique inside, see the right image for reference.
 
-<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/vibrationModule.PNG" style="width:50%; height:auto;">
-
+<p>
+<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/vibrationModule.PNG" style="width:50%; height:auto;"><br/>
+</p>
 
 Overview:
 
