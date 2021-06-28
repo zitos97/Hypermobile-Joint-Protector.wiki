@@ -3,7 +3,7 @@ What might sound trivial, but I found to be of crucial importance for the progre
 In total, there were seven different yarns/threads. To get approximately equal testing conditions, I cut all of them of the same length. I then connected them to a multimeter and compared the resulting resistance values. The following image visualizes the results (I am sorry for the bad image quality).
 <p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/YarnEvaluation.png" alt="Testing for which of the yarns I could measure resistance." width="800" height="575" class="img-responsive atto_image_button_middle"><br></p>
 
-As depicted above, there are three yarns and threads for which I could not measure any resistance at all. In addition to that, I observed that the metal soft yarn teared up easily which disqualifies it for crocheting, as well. All other four yarns (see lower row) seem to be test-worthy w.r.t. the incorporation into the stretch sensor (see next page). 
+As depicted above, there are three yarns and threads for which I could not measure any resistance at all. In addition to that, I observed that the metal soft yarn teared up easily which disqualifies it for crocheting, as well. All other four yarns (see lower row) appeared to be test-worthy w.r.t. the incorporation into the stretch sensor. During further experiments (especially w.r.t. to evaluating its suitability for crocheting), I decided on the Bobbin thread.
 
 
 Overview:
