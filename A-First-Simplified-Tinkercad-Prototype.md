@@ -1,0 +1,1 @@
+Before implementing your hardware, it might make sense to plan and test your circuit beforehand, e.g., by using tools such as Fritzing and Tinkercad.
