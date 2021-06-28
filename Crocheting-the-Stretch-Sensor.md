@@ -3,3 +3,18 @@
 
 
 or this purpose, I will define a suitable final length and elasticity for the sensor basis as well as determining the most stable way to incorporate the Bobbin Thread into the basis such that when measuring the resistance, the differences may be even more visible than in these first experiments.</p><p><br></p><p>As announced in the last week, I made a cord stretch sensor which uses the Bobbin Stainless Steel as conductive thread. In order to achieve a more visible change in resistance when stretching the sensor, I crocheted the conductive thread directly together with the wool. Afterwards, I incorporated the elastic yarn as usual. As expected, since I used more conductive thread in the sensor, the resistance of the unstretched sensor is already much higher than for the sensor I tested in the previous experiments (~110 Ohm vs. 18 Ohm). As a consequence, when stretching the sensor, the resistance nearly halves immediately (down to at least 50 Ohm).&nbsp;</p>
+
+
+
+Overview:
+
+1. [Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
+2. [Concept](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Concept)
+3. [List of Materials](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/List-of-Materials)
+4. [Material Experiments](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Material-Experiments)
+5. [A First Simple Tinkercad Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/A-First-Simplified-Tinkercad-Prototype)
+6. [Crocheting the Stretch Sensor](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Crocheting-the-Stretch-Sensor)
+7. [Building and Testing a Simple Physical Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Building-and-Testing-a-Simple-Physical-Prototype)
+8. [Constructing the Vibe Module](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Constructing-the-Vibe-Module)
+9. [Putting It All Together: Construction of the Interactive Sleeve](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Putting-It-All-Together:-Construction-of-the-Interactive-Sleeve)
+10. [Lessons Learned](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Lessons-Learned)
