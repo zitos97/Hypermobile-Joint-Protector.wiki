@@ -4,11 +4,11 @@ Below, you can see a simple circuit with which I tested how to successfully conn
 
 To do so, connect one end of the conductive thread to the power source and another one to an analog input. Connect an additional thread (or yarn) T1 to this connection (e.g., with the help of a simple but tight knot). T1 will be used as a voltage divider that is hence connected to a resistor of 150 Ohm (again, you can use a simple but tight knot around one end of the resistor that was deformed into a loop). A further thread connects the other end of the resistor to the microcontroller's ground. This completes our first physical circuit.
 
-In an experiment, we want to check whether we can indeed measure a steady change in resistance when stretching the sensor.
-For that purpose, we upload [this](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Arduino%20Code/sensorAndLilypadOnly/sensorAndLilypadOnly.ino) code to our microcontroller and plot the outputs. 
+With a little experiment, we can now check if our stretch sensor works correctly.
+For that purpose, upload [this](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Arduino%20Code/sensorAndLilypadOnly/sensorAndLilypadOnly.ino) code to your microcontroller and plot the outputs. 
 
-[This](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/Prototype.mp4) video demonstrates how the values successfully evolved when the sensor is stretched.
-But we can also observe that the sensor needs some seconds to get back to its initial (unstretched) state. Since the measured values regenerate accordingly slowly and might alternate around the initial baseline, I will incorporate some error tolerance (+-10%) associated with the calibrated threshold in the final program. This should stabilize the identification of overstretchings. 
+[This](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/Prototype.mp4) video demonstrates how the values successfully evolved when my sensor was stretched.
+But we can also observe that the sensor needed some seconds to get back to its initial (unstretched) state. Since the measured values regenerate accordingly slowly and might alternate around the initial baseline, I decided to incorporate some error tolerance (+-10%) associated with the calibrated threshold in the final program (which we will see later on). This should stabilize the identification of overstretchings. 
 
 
 Overview:
