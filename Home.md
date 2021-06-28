@@ -1,3 +1,6 @@
+In case you want to get this project done step-by-step, read through the following pages:
+
+
 <h1 style="text-align:center;color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;"><span style="color:#0431B4;"><span>Developing a Hypermobile Joint Protection Assistant</span></span></h1>
 
 <h3 style="color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;"><span style="color:#0431B4;">Exploring Ideas&nbsp;</span></h3><p>
