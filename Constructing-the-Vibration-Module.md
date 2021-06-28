@@ -4,6 +4,9 @@ First, cut a small piece of plastic in an oval form large enough to add the vibe
 
 <img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/vibrationModule.PNG" style="width:50%; height:auto;">
 
+
+
+
 Overview:
 
 1. [Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
