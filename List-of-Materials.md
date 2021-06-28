@@ -1,5 +1,4 @@
 
-<h4 style="color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;"><span style="color:#0B2161;"> List of Materials</span></h4>
 <ul><li>Arm Sleeve (e.g. for cyclists) or Compression Sleeve<ul><li> the basis on/in which the other components will be integrated </li>
 <li> must be tight and elastic </li>
 </ul></li></ul><p></p>
