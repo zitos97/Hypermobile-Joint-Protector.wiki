@@ -22,3 +22,17 @@
 <li>Soldering Iron<ul><li>soldering the conductives of the vibe module to the snaps which are in turn connected to the conductive yarn</li></ul></li>
 </ul><ul><li style="color:#c7c7c7;">Conductive Thread<br><ul><li style="color:#c7c7c7;">alternative to conductive yarn in circuit</li></ul></li><li style="color:#c7c7c7;">Stretchable Conductive Fabric
 <ul><li style="color:#c7c7c7;"> could be used instead of the self-knitted stretching sensor</li></ul></li></ul><p><br></p><p></p>
+
+
+Overview:
+
+1. [Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
+2. [Concept](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Concept)
+3. [List of Materials](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/List-of-Materials)
+4. [Material Experiments](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Material-Experiments)
+5. [A First Simple Tinkercad Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/A-First-Simplified-Tinkercad-Prototype)
+6. [Crocheting the Stretch Sensor](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Crocheting-the-Stretch-Sensor)
+7. [Building and Testing a Simple Physical Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Building-and-Testing-a-Simple-Physical-Prototype)
+8. [Constructing the Vibe Module](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Constructing-the-Vibe-Module)
+9. [Putting It All Together: Construction of the Interactive Sleeve](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Putting-It-All-Together:-Construction-of-the-Interactive-Sleeve)
+10. [Lessons Learned](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Lessons-Learned)
