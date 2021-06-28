@@ -1,0 +1,1 @@
+Note: The proposed construction works, but appears too clumsy to me.
