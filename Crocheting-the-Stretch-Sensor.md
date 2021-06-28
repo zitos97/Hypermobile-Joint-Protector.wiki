@@ -11,9 +11,9 @@ To make the sensor stretchy, use a needle and some non-conductive yarn to sew so
 Finally, pull the loose ends of the conductive yarn through the non-elastic part of the sensor towards the sensor's ends.
 The outcome of the above instruction could look like this:
 
-<p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/stretchSensorMaterials.png" alt="Materials to use/test for the stretch sensor." width="50%" height="auto"><br></p>
+<p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/stretchSensor.PNG" width="50%" height="auto"><br></p>
 
-You can verify that your sensor works correctly by measuring its resistance while stretching. For that, use the multimeter. You should observe that the resistance significantly decreases during stretching and goes back to its initial state almost immediately after release.  One exemplary video of such an experiment can be found hereTODO. 
+You can verify that your sensor works correctly by measuring its resistance while stretching. For that, use the multimeter. You should observe that the resistance significantly decreases during stretching and goes back to its initial state almost immediately after release.  One exemplary video of such an experiment can be found [here](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/correctlyUsedMultimeter.mp4). 
 
 
 Overview:
