@@ -1,0 +1,1 @@
+Important to test the materials before using them. I made the experience that conductive yarns might differ significantly in their resistance and stability. I documented some of my experiments and conclusions below:
