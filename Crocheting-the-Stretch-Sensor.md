@@ -4,12 +4,14 @@ Equipped with the four different yarns selected through the [material experiment
 In the image above, we can see the conductive yarns/threads in the leftmost column. In the second column, there are two different types of elastic yarn that I tested for making the sensor elastic (it turned out that the upper one teared up easily while crocheting). The wool and the crochet hook on the top right build the starting position of the construction. We will test later on the effect of stretching on our finished sensor(s) with the multimeter depicted on the bottom right.
 
 <h5>Crocheting the Stretch Sensor Basis</h5>
-For the construction of the stretch sensor, use the wool and the crochet hook while following the instructions of this video - but start with five chain stitches only. Stop after finishing the fifth row. Take the conductive yarn in addition to the wool in your hand but leave around five centimeters of loose, unused yarn at the end. Continue crocheting according to the technique presented in this video.  Crochet 20 rows such that you get ten “ribs” on each side of the cord.  We will need this rib-like structure to make the cord elastic. Cut the conductive yarn such that you get again a loose end of around five centimeters. Finally, crochet again five normal rows of wool only on top, exactly as we have done it in the beginning. 
+For the construction of the stretch sensor, use the wool and the crochet hook while following the instructions of [this](https://www.youtube.com/watch?v=aAxGTnVNJiE) video - but start with five chain stitches only. Stop after finishing the fifth row. Take the conductive yarn in addition to the wool in your hand but leave around five centimeters of loose, unused yarn at the end. Continue crocheting according to the technique presented in [this](https://www.youtube.com/watch?v=g86s0c9NzB0) video. Crochet 20 rows such that you get ten “ribs” on each side of the cord. We will need this rib-like structure to make the cord elastic. Cut the conductive yarn such that you get again a loose end of around five centimeters. Finally, crochet again five normal rows of wool only on top, exactly as we have done it in the beginning. 
 
-To make the sensor stretchy, sew some elastic yarn or elastic band with a needle and some non-conductive yarn on the left and right backside of the rib-like sensor part, pulling together the ribs on each side. When doing it correctly,  the distance between the ribs increases when stretched and pulls together when released. 
+To make the sensor stretchy, use a needle and some non-conductive yarn to sew some elastic yarn band at the left and right backside of the rib-like part of the sensor, pulling together those ribs. When doing it correctly, the distance between the ribs increases when stretched and pulls together when released. 
+
 Finally, pull the loose ends of the conductive yarn through the non-elastic part of the sensor towards the sensor's ends.
-Below TODO is depicted how an outcome of the above instruction could look like.
-TODO
+The outcome of the above instruction could look like this:
+
+<p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/stretchSensorMaterials.png" alt="Materials to use/test for the stretch sensor." width="50%" height="auto"><br></p>
 
 You can verify that your sensor works correctly by measuring its resistance while stretching. For that, use the multimeter. You should observe that the resistance significantly decreases during stretching and goes back to its initial state almost immediately after release.  One exemplary video of such an experiment can be found hereTODO. 
 
