@@ -1,24 +1,15 @@
 If you want to explore the evolution of this project, feel free to have a look at the following pages:
 
-[Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
-
-[Concept](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Concept)
-
-[A First Simple Tinkercad Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/A-First-Simplified-Tinkercad-Prototype)
-
-[List of Materials](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/List-of-Materials)
-
-[Material Experiments](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Material-Experiments)
-
-[Crocheting the Stretch Sensor](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Crocheting-the-Stretch-Sensor)
-
-[Building and Testing a Simple Physical Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Building-and-Testing-a-Simple-Physical-Prototype)
-
-[Constructing the Vibe Module](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Constructing-the-Vibe-Module)
-
-[Putting It All Together: Construction of the Interactive Sleeve](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Putting-It-All-Together:-Construction-of-the-Interactive-Sleeve)
-
-[Lessons Learned](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Lessons-Learned)
+1. [Background](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Background)
+2. [Concept](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Concept)
+3. [List of Materials](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/List-of-Materials)
+4. [Material Experiments](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Material-Experiments)
+5. [A First Simple Tinkercad Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/A-First-Simplified-Tinkercad-Prototype)
+6. [Crocheting the Stretch Sensor](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Crocheting-the-Stretch-Sensor)
+7. [Building and Testing a Simple Physical Prototype](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Building-and-Testing-a-Simple-Physical-Prototype)
+8. [Constructing the Vibe Module](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Constructing-the-Vibe-Module)
+9. [Putting It All Together: Construction of the Interactive Sleeve](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Putting-It-All-Together:-Construction-of-the-Interactive-Sleeve)
+10. [Lessons Learned](https://github.com/zitos97/Hypermobile-Joint-Protector/wiki/Lessons-Learned)
 
 
 <h1 style="text-align:center;color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;"><span style="color:#0431B4;"><span>Developing a Hypermobile Joint Protection Assistant</span></span></h1>
