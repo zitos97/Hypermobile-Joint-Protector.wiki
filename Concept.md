@@ -8,9 +8,9 @@ Let's now take a more technical viewpoint: We will base the identification of el
 We propose a possible design for the _Hypermobile Joint Protector_ including its main technical elements with the illustrations depicted below. Throughout the implementation of this project, we will stick to this main design concept. I suggest integrating the stretch sensor as well as the actuators in an arm sleeve that is elastic and sticks tight to the body. Such arm sleeves maintain the joint's overall mobility and will enable to user to perceive the feedback. (Note: To date, the vibrotactile feedback of my low-fi prototype is still hardly perceivable. Some further improvements must be carried out.)
 
 <p float="left">
-<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptLateral.png" alt="A lateral view on the design of the joint protection assistant." width="33%">
-<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptDorsal.png" alt="A dorsal view on the design of the joint protection assistant." width="33%">
-<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptVentral.png" alt="A ventral view on the design of the joint protection assistant." width="33%">
+<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptLateral.png" alt="A lateral view on the design of the joint protection assistant." width="29%">
+<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptDorsal.png" alt="A dorsal view on the design of the joint protection assistant." width="40%">
+<img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/ConceptVentral.png" alt="A ventral view on the design of the joint protection assistant." width="20%">
 </p>
 
 
