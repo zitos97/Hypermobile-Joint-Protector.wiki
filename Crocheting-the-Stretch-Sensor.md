@@ -13,7 +13,7 @@ The outcome of the above instruction could look like this:
 
 <p><img src="https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Photos/stretchSensor.PNG" width="50%" height="auto"><br></p>
 
-You can verify that your sensor works correctly by measuring its resistance while stretching. For that, use the multimeter. You should observe that the resistance significantly decreases during stretching and goes back to its initial state almost immediately after release.  One exemplary video of such an experiment can be found [here](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/correctlyUsedMultimeter.mp4). 
+You can verify that your sensor works correctly by measuring its resistance while stretching. For that, use the multimeter. You should observe that the resistance significantly decreases during stretching and goes back to its initial state almost immediately after release.  An examplary video of such an experiment can be found [here](https://github.com/zitos97/Hypermobile-Joint-Protector/blob/master/Media/Videos/correctlyUsedMultimeter.mp4). 
 
 
 Overview:
